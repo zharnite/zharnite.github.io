@@ -321,30 +321,17 @@ body.blog {
   margin: 2.4rem 0;
 }
 
-/* A recipe told in pictures: a large looping clip or photo (.pic-hero), and
-   numbered steps (.pic-steps), each a title over a square photo on the left
-   and its text on the right. Photo and text stack on phones. */
-.post-body video {
-  display: block;
-  max-width: 100%;
-  height: auto;
-}
-
+/* A recipe told in pictures: a large photo (.pic-hero), and numbered steps
+   (.pic-steps), each a title over a square photo on the left and its text on
+   the right. Photo and text stack on phones. */
 .post-body figure {
   margin: 2.4rem 0;
 }
 
-.pic-hero img,
-.pic-hero video {
+.pic-hero img {
   width: 100%;
   margin: 0;
   border-radius: 0.6rem;
-}
-
-.pic-hero video,
-.pic-steps img {
-  aspect-ratio: 1;
-  background: var(--panel-edge);
 }
 
 .pic-hero figcaption {
@@ -388,8 +375,10 @@ body.blog {
 
 .pic-steps img {
   width: 100%;
+  aspect-ratio: 1;
   margin: 0;
   border-radius: 0.6rem;
+  background: var(--panel-edge);
 }
 
 .pic-steps li > div p {
