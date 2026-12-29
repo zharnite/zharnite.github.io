@@ -1,6 +1,6 @@
 # GitHub Pages builds the site with Jekyll on every push. Only files that
 # start with front matter (the block between two --- lines) are processed;
-# index.html, the scripts and the shaders are copied as they are.
+# index.html, the scripts and the styles are copied as they are.
 
 title: zharnite
 description: Hi, I'm zharnite! A software engineer and 3D hobbyist.

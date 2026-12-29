@@ -1,6 +1,6 @@
 /* The blog: the listing and posts. Loaded after style.css, on pages that
-   carry class="blog" on <body>. These pages set no data-theme, so they get
-   the plain page's tokens: dark ink on white.
+   carry class="blog" on <body>, and built on the same colours: dark ink on
+   white.
 
    Skeleton sets 1rem to 10px. */
 
